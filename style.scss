@@ -1,0 +1,217 @@
+$primary: #1e3a8a;
+$blue: #2563eb;
+$yellow: #f59e0b;
+$green: #15803d;
+$red: #b91c1c;
+$bg: #eaf3ff;
+$card: #ffffff;
+$text: #1f2937;
+$border: #dbeafe;
+
+@mixin centerFlex($direction: row) {
+	display: flex;
+	flex-direction: $direction;
+	justify-content: center;
+	align-items: center;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: $bg;
+	color: $text;
+	line-height: 1.6;
+}
+
+.page-wrapper {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 1.5rem;
+}
+
+.site-header,
+.site-footer {
+	text-align: center;
+	margin-bottom: 1.5rem;
+}
+
+.site-header h1 {
+	color: $primary;
+	font-size: 2.7rem;
+	margin-bottom: 0.5rem;
+}
+
+.game-layout {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.5rem;
+}
+
+.card {
+	background-color: $card;
+	border: 2px solid $border;
+	border-radius: 18px;
+	padding: 1.5rem;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+	animation: fadeIn 0.6s ease;
+}
+
+.card h2 {
+	color: $primary;
+	margin-bottom: 1rem;
+	font-size: 1.4rem;
+}
+
+.hangman-image-wrap {
+	@include centerFlex();
+	background-color: #f5f7fb;
+	border-radius: 14px;
+	padding: 1rem;
+	min-height: 360px;
+	margin-bottom: 1rem;
+}
+
+.hangman-image-wrap img {
+	max-width: 320px;
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.status-box,
+.used-letters-box,
+.message-box {
+	background-color: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-radius: 12px;
+	padding: 1rem;
+	margin-top: 1rem;
+}
+
+.word-display {
+	@include centerFlex();
+	flex-wrap: wrap;
+	gap: 0.7rem;
+	min-height: 70px;
+	margin: 1.5rem 0;
+}
+
+.letter-slot {
+	width: 44px;
+	height: 54px;
+	border-bottom: 3px solid $primary;
+	font-size: 1.8rem;
+	font-weight: bold;
+	text-transform: uppercase;
+	@include centerFlex();
+	background-color: #f8fbff;
+	border-radius: 8px 8px 0 0;
+}
+
+.guess-area {
+	margin-bottom: 1rem;
+}
+
+.guess-area label {
+	display: block;
+	font-weight: bold;
+	margin-bottom: 0.5rem;
+}
+
+.guess-controls {
+	display: flex;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+}
+
+#letter-input {
+	width: 100px;
+	padding: 0.8rem;
+	font-size: 1.1rem;
+	text-align: center;
+	text-transform: uppercase;
+	border: 2px solid #93c5fd;
+	border-radius: 10px;
+	outline: none;
+}
+
+#letter-input:focus {
+	border-color: $blue;
+	box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button {
+	border: none;
+	border-radius: 10px;
+	padding: 0.85rem 1.2rem;
+	font-size: 1rem;
+	font-weight: bold;
+	cursor: pointer;
+	transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+	transform: translateY(-2px);
+}
+
+button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+	transform: none;
+}
+
+#guess-button {
+	background-color: $blue;
+	color: #ffffff;
+}
+
+#play-again-button {
+	background-color: $yellow;
+	color: #111827;
+	margin-top: 1rem;
+}
+
+.message-box {
+	font-weight: bold;
+	min-height: 60px;
+}
+
+.message-info {
+	color: $primary;
+}
+
+.message-win {
+	color: $green;
+}
+
+.message-lose {
+	color: $red;
+}
+
+.site-footer {
+	margin-top: 1.5rem;
+	font-size: 0.95rem;
+	color: #475569;
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@media (min-width: 768px) {
+	.game-layout {
+		grid-template-columns: 1fr 1fr;
+	}
+}

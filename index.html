@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Word Zoom Hangman</title>
+	<link rel="stylesheet" href="css/style.css">
+	<script src="js/app.js" defer="defer"></script>
+</head>
+<body>
+	<div class="page-wrapper">
+		<header class="site-header">
+			<h1>Word Zoom Hangman</h1>
+			<p>Guess the hidden word before the hangman is complete.</p>
+		</header>
+
+		<main class="game-layout">
+			<section class="card">
+				<h2>Hangman</h2>
+
+				<div class="hangman-image-wrap">
+					<img id="hangman-image" src="images/hangman0.svg" alt="Hangman stage">
+				</div>
+
+				<div class="status-box">
+					<p><strong>Hint:</strong> <span id="hint-text">Loading...</span></p>
+					<p><strong>Wrong Guesses:</strong> <span id="wrong-count">0</span> / <span id="max-wrong">6</span></p>
+				</div>
+			</section>
+
+			<section class="card">
+				<h2>Guess the Word</h2>
+
+				<div id="word-display" class="word-display" aria-live="polite"></div>
+
+				<div class="guess-area">
+					<label for="letter-input">Enter a letter:</label>
+					<div class="guess-controls">
+						<input type="text" id="letter-input" maxlength="1" autocomplete="off">
+						<button id="guess-button" type="button">Guess</button>
+					</div>
+				</div>
+
+				<div class="used-letters-box">
+					<h3>Used Letters</h3>
+					<p id="used-letters">None</p>
+				</div>
+
+				<div id="message-box" class="message-box">Loading game...</div>
+
+				<div class="actions">
+					<button id="play-again-button" type="button">Play Again</button>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<p>&copy; 2026 Ayush Nemiwal • COMP2132 Project</p>
+		</footer>
+	</div>
+</body>
+</html>

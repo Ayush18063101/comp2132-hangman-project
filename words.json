@@ -1,0 +1,44 @@
+{
+	"words": [
+		{
+			"word": "javascript",
+			"hint": "A programming language used for websites."
+		},
+		{
+			"word": "browser",
+			"hint": "Chrome and Firefox are examples of this."
+		},
+		{
+			"word": "github",
+			"hint": "A popular platform for code repositories."
+		},
+		{
+			"word": "object",
+			"hint": "A JavaScript structure that stores data."
+		},
+		{
+			"word": "function",
+			"hint": "A reusable block of code."
+		},
+		{
+			"word": "network",
+			"hint": "A group of connected devices."
+		},
+		{
+			"word": "animation",
+			"hint": "A visual effect that creates movement."
+		},
+		{
+			"word": "semantic",
+			"hint": "Meaningful HTML structure is called this."
+		},
+		{
+			"word": "session",
+			"hint": "Your COMP2132 classes are organized by this."
+		},
+		{
+			"word": "developer",
+			"hint": "A person who writes software."
+		}
+	]
+}
